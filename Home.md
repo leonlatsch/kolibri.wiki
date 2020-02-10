@@ -1,1 +1,1 @@
-Welcome to the olivia wiki!
+You can find the Wiki [here](https://olivia.leonlatsch.dev).
